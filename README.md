@@ -56,11 +56,11 @@ Best climbing fitness per generation, mean ± spread over 4 seeds:
 
 | Population size | Genome size |
 |---|---|
-| ![Population size](docs/figures/population_size.png) | ![Genome size](docs/figures/genome_size.png) |
+| ![Population size](figures/population_size.png) | ![Genome size](figures/genome_size.png) |
 
 | Mutation rate | Motor strength |
 |---|---|
-| ![Mutation rate](docs/figures/mutation_rate.png) | ![Motor strength](docs/figures/motor_strength.png) |
+| ![Mutation rate](figures/mutation_rate.png) | ![Motor strength](figures/motor_strength.png) |
 
 **What I learned**
 
@@ -75,7 +75,7 @@ The starter template only had blind, open-loop oscillators. I built a controller
 
 **Result: a statistical tie with the blind controller** (about 0.64 m open-loop vs 0.58 m world-aware).
 
-![Open-loop vs world-aware controller](docs/figures/controller_open_vs_world_aware.png)
+![Open-loop vs world-aware controller](figures/controller_open_vs_world_aware.png)
 
 My interpretation: on a static task with a fixed goal, evolution bakes a good gait into the body itself, so handing the controller the goal signal adds little. A single scalar reading and no model of its own body also limits what feedback can do. Feedback should earn its keep only when the world actually changes during a run, which I did not test.
 
@@ -85,7 +85,7 @@ My interpretation: on a static task with a fixed goal, evolution bakes a good ga
 
 **Result: it did not work.** On 500 random creatures with 5-fold cross-validation, the predicted-versus-actual rank correlation (Spearman) was only **ρ = 0.14**, and classification of whether a creature moves at all was a coin flip (**AUC 0.53**). A stronger, independent RandomForest model failed the same way, which points to the task being chaotic rather than the model being weak: tiny differences in body and contact lead to very different outcomes (a butterfly effect), and body features alone do not determine climbing.
 
-![Surrogate predicted vs actual fitness](docs/figures/surrogate_predicted_vs_actual.png)
+![Surrogate predicted vs actual fitness](figures/surrogate_predicted_vs_actual.png)
 
 ## Conclusions and future work
 
