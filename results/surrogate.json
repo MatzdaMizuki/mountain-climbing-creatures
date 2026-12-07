@@ -1,0 +1,6 @@
+{
+ "n": 500,
+ "rank_acc": 0.142,
+ "viability_auc": 0.534,
+ "frac_viable": 0.334
+}

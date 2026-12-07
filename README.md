@@ -95,7 +95,27 @@ My interpretation: on a static task with a fixed goal, evolution bakes a good ga
 
 ## About this repository
 
-This repository documents the design, experiments and results of my coursework project. The simulation source code is not included here, and the starter code provided by the lecturer is not mine to redistribute.
+This repository contains the code I wrote for the project, together with the results and figures.
+
+```
+src/                        my Part B code
+  mountain_simulation.py      headless mountain arena, climbing evaluation, world-aware controller
+  mountain_ga.py              the climbing genetic algorithm (encoding modes, elitism, logging)
+  run_experiments.py          runs the full experiment matrix (4 seeds) into results/
+  plots.py                    figures from results/results.json
+  surrogate.py                the learned surrogate model (features and MLP)
+  surrogate_ga.py             the GA that screens offspring with the surrogate
+  make_surrogate_figure.py    predicted-versus-actual figure
+  cw_mountain_playback.py     GUI replay of a champion genome
+  climb_fitness.py            my climbing-fitness methods (excerpt, see below)
+champions/                  best genome found in each experiment (CSV)
+results/                    raw results (results.json), summary table, surrogate metrics
+figures/                    figures used in this README
+```
+
+**What is not included.** The starter code from the course (the genome, population, simulation and GA modules, and the mountain arena `cw-envt.py` with its mesh) is not mine to redistribute, so it is left out. My changes to the course `Creature` class are published separately in `src/climb_fitness.py`. This means the code here is for reading and review. It does not run on its own, because it imports the course modules. The results and figures are the actual output of my runs.
+
+**Dependencies.** Python 3.11, PyBullet 3.2.7, NumPy, Matplotlib and scikit-learn (see `requirements.txt`).
 
 ## Author
 
