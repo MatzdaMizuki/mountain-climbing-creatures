@@ -1,3 +1,8 @@
+# ==========================================================================
+# MY CODE (Part B project).
+# Runs the whole experiment matrix (population, mutation, genome size,
+# motor force, controller) with 4 seeds each and writes results/.
+# ==========================================================================
 """
 Part B -- experiment driver.
 

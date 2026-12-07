@@ -1,3 +1,7 @@
+# ==========================================================================
+# MY CODE (Part B project).
+# The GA that uses the surrogate to screen offspring before simulating.
+# ==========================================================================
 """
 Part B (exceptional) -- surrogate-assisted GA ("evolving in imagination").
 

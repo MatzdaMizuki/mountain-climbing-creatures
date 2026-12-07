@@ -1,3 +1,8 @@
+# ==========================================================================
+# MY CODE (Part B project), except where marked "[ADAPTED FROM COURSE CODE]".
+# Headless mountain arena + climbing evaluation + the world-aware controller.
+# The mountain mesh itself (src/shapes/gaussian_pyramid.*) is provided by the course.
+# ==========================================================================
 """
 Part B -- mountain-climbing simulation  (code written for the coursework).
 
@@ -41,7 +46,9 @@ class MountainSimulation:
         self.controller_mode = "open"
         self._build_world()
 
-    # ---- world construction (adapted from src/cw-envt.py, made headless) ----
+    # ---- [ADAPTED FROM COURSE CODE] world construction ----
+    # The arena walls, floor and mountain loading below are adapted from the
+    # course environment file (cw-envt.py), rewritten to run headless.
 
     def _make_arena(self, arena_size=ARENA_SIZE, wall_height=1):
         pid = self.physicsClientId
@@ -79,7 +86,7 @@ class MountainSimulation:
                    physicsClientId=pid)
         self.creature_id = None
 
-    # ---- evaluation ----
+    # ---- [MY CODE] evaluation, climbing fitness and world-aware controller ----
 
     def run_creature(self, cr, iterations=1500, start_xy=(0, -6)):
         """Drop `cr` at the foot of the mountain and simulate it, recording its

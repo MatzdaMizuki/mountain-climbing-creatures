@@ -1,3 +1,9 @@
+# ==========================================================================
+# MY CODE (Part B project).
+# The climbing GA. Adapted from the course ga.py: it reuses the course
+# genome, population and creature modules but adds the parameter sweeps,
+# encoding modes, logging and the climbing fitness.
+# ==========================================================================
 """
 Part B -- genetic algorithm for the mountain-climbing task (my own code).
 

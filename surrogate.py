@@ -1,3 +1,8 @@
+# ==========================================================================
+# MY CODE (Part B project).
+# The learned surrogate model ("evolving in imagination"): body features
+# plus a small neural network that predicts climbing fitness without physics.
+# ==========================================================================
 """
 Part B (exceptional) -- a learned surrogate "world model" of the climbing task.
 

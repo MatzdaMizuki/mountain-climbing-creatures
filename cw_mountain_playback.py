@@ -1,3 +1,8 @@
+# ==========================================================================
+# MY CODE (Part B project).
+# GUI replay of a champion genome on the mountain. The arena set-up is
+# adapted from the course environment file (cw-envt.py); the replay is mine.
+# ==========================================================================
 """
 Part B -- GUI playback for the video (my own code).
 

@@ -1,3 +1,7 @@
+# ==========================================================================
+# MY CODE (Part B project).
+# Predicted-versus-actual figure for the surrogate model.
+# ==========================================================================
 """
 Part B (exceptional) -- evidence figure for the surrogate world-model study.
 

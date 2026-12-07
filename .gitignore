@@ -1,4 +1,7 @@
-_work/
-.DS_Store
 __pycache__/
 *.pyc
+.DS_Store
+temp*.urdf
+test.urdf
+elite_*.csv
+best_*.csv

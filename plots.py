@@ -1,3 +1,7 @@
+# ==========================================================================
+# MY CODE (Part B project).
+# Draws the result figures from results/results.json.
+# ==========================================================================
 """
 Part B -- plotting (my own code).
 
